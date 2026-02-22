@@ -1,0 +1,144 @@
+{
+  "source": "实际抓取 + 手动验证",
+  "note": "根据网页实际左侧目录抓取的真实URL",
+  "mapping": {
+    "准备工作": {
+      "获取API Key": "https://www.alibabacloud.com/help/zh/model-studio/get-api-key",
+      "配置API Key到环境变量": "https://www.alibabacloud.com/help/zh/model-studio/configure-api-key-through-environment-variables",
+      "安装SDK": "https://www.alibabacloud.com/help/zh/model-studio/install-sdk"
+    },
+    "对话": {
+      "千问": "https://www.alibabacloud.com/help/zh/model-studio/qwen-api-reference/",
+      "OpenAI Chat": "https://www.alibabacloud.com/help/zh/model-studio/compatibility-of-openai-with-dashscope",
+      "OpenAI Responses": "https://www.alibabacloud.com/help/zh/model-studio/compatibility-with-openai-responses-api",
+      "DashScope": "https://www.alibabacloud.com/help/zh/model-studio/dashscope",
+      "DeepSeek": "https://www.alibabacloud.com/help/zh/model-studio/deepseek-api",
+      "Kimi": "https://www.alibabacloud.com/help/zh/model-studio/kimi-api",
+      "GLM": "https://www.alibabacloud.com/help/zh/model-studio/glm"
+    },
+    "图像生成": {
+      "千问-文生图": "https://www.alibabacloud.com/help/zh/model-studio/qwen-image-api",
+      "千问-图像编辑": "https://www.alibabacloud.com/help/zh/model-studio/qwen-image-edit-api",
+      "千问-图像翻译": "https://www.alibabacloud.com/help/zh/model-studio/qwen-mt-image-api",
+      "文生图Z-Image": "https://www.alibabacloud.com/help/zh/model-studio/z-image-api-reference",
+      "万相-文生图V2": "https://www.alibabacloud.com/help/zh/model-studio/text-to-image-v2-api-reference",
+      "万相-图像生成与编辑2.6": "https://www.alibabacloud.com/help/zh/model-studio/wan-image-generation-api-reference",
+      "万相-通用图像编辑2.5": "https://www.alibabacloud.com/help/zh/model-studio/wan2-5-image-edit-api-reference",
+      "万相-通用图像编辑2.1": "https://www.alibabacloud.com/help/zh/model-studio/wanx-image-edit-api-reference",
+      "图像擦除补全": "https://www.alibabacloud.com/help/zh/model-studio/image-erase-completion-api-reference",
+      "AI试衣OutfitAnyone": "https://www.alibabacloud.com/help/zh/model-studio/outfitanyone/",
+      "AI试衣-Plus版": "[NEEDS_VERIFICATION]",
+      "AI试衣-图片分割": "[NEEDS_VERIFICATION]",
+      "常见问题": "https://www.alibabacloud.com/help/zh/model-studio/image-faq"
+    },
+    "视频生成": {
+      "万相-图生视频-基于首帧": "https://www.alibabacloud.com/help/zh/model-studio/image-to-video-api-reference/",
+      "万相-图生视频-视频特效": "https://www.alibabacloud.com/help/zh/model-studio/wanx-video-effects",
+      "万相-图生视频-基于首尾帧": "https://www.alibabacloud.com/help/zh/model-studio/image-to-video-by-first-and-last-frame-api-reference",
+      "万相-参考生视频": "https://www.alibabacloud.com/help/zh/model-studio/wan-video-to-video-api-reference",
+      "万相-文生视频": "https://www.alibabacloud.com/help/zh/model-studio/text-to-video-api-reference",
+      "万相-通用视频编辑": "https://www.alibabacloud.com/help/zh/model-studio/wanx-vace-api-reference",
+      "万相-图生动作": "https://www.alibabacloud.com/help/zh/model-studio/wan-animate-move-api",
+      "万相-视频换人": "https://www.alibabacloud.com/help/zh/model-studio/wan-animate-mix-api",
+      "万相-数字人": "https://www.alibabacloud.com/help/zh/model-studio/wan-s2v-overview/"
+    },
+    "wan2.2-s2v": {
+      "wan2.2-s2v 图像检测": "https://www.alibabacloud.com/help/zh/model-studio/wan-s2v-detect-api",
+      "wan2.2-s2v 视频生成": "https://www.alibabacloud.com/help/zh/model-studio/wan-s2v-api"
+    },
+    "图生舞蹈视频-AnimateAnyone": {
+      "图生舞蹈视频-舞动人像AnimateAnyone": "https://www.alibabacloud.com/help/zh/model-studio/animateanyone-quick-start/",
+      "AnimateAnyone 图像检测": "https://www.alibabacloud.com/help/zh/model-studio/animate-anyone-detect-api",
+      "AnimateAnyone 动作模板生成": "https://www.alibabacloud.com/help/zh/model-studio/animate-anyone-template-api",
+      "AnimateAnyone 视频生成": "https://www.alibabacloud.com/help/zh/model-studio/animateanyone-video-generation-api"
+    },
+    "图生唱演视频-EMO": {
+      "图生唱演视频-悦动人像EMO": "https://www.alibabacloud.com/help/zh/model-studio/emo-quick-start/",
+      "EMO 图像检测": "https://www.alibabacloud.com/help/zh/model-studio/emo-detect-api",
+      "EMO 视频生成": "https://www.alibabacloud.com/help/zh/model-studio/emo-api"
+    },
+    "图生播报视频-LivePortrait": {
+      "图生播报视频-灵动人像LivePortrait": "https://www.alibabacloud.com/help/zh/model-studio/liveportrait-quick-start/",
+      "LivePortrait 图像检测": "https://www.alibabacloud.com/help/zh/model-studio/liveportrait-detect-api",
+      "LivePortrait 视频生成": "https://www.alibabacloud.com/help/zh/model-studio/liveportrait-api"
+    },
+    "视频口型替换-VideoRetalk": {
+      "视频口型替换-声动人像VideoRetalk": "https://www.alibabacloud.com/help/zh/model-studio/videoretalk/",
+      "VideoRetalk视频生成": "https://www.alibabacloud.com/help/zh/model-studio/videoretalk-api"
+    },
+    "图生表情包视频-Emoji": {
+      "图生表情包视频-表情包Emoji": "https://www.alibabacloud.com/help/zh/model-studio/emoji-quick-start/",
+      "Emoji 图像检测": "https://www.alibabacloud.com/help/zh/model-studio/emoji-detect-api",
+      "Emoji 视频生成": "https://www.alibabacloud.com/help/zh/model-studio/emoji-api"
+    },
+    "视频风格重绘": {
+      "视频风格重绘": "https://www.alibabacloud.com/help/zh/model-studio/video-style-transform-api-reference"
+    },
+    "专项模型": {
+      "Qwen-MT 翻译模型": "https://www.alibabacloud.com/help/zh/model-studio/qwen-mt-api",
+      "Qwen-Deep-Research 深入研究模型": "https://www.alibabacloud.com/help/zh/model-studio/qwen-deep-research-api",
+      "Qwen-OCR 文字提取模型": "https://www.alibabacloud.com/help/zh/model-studio/qwen-vl-ocr-api-reference"
+    },
+    "实时多模态": {
+      "客户端事件": "https://www.alibabacloud.com/help/zh/model-studio/client-events",
+      "服务端事件": "https://www.alibabacloud.com/help/zh/model-studio/server-events",
+      "Python SDK": "https://www.alibabacloud.com/help/zh/model-studio/omni-realtime-python-sdk",
+      "Java SDK": "https://www.alibabacloud.com/help/zh/model-studio/omni-realtime-java-sdk",
+      "实时多模态交互流程": "https://www.alibabacloud.com/help/zh/model-studio/omni-realtime-interaction-process"
+    },
+    "语音合成": {
+      "实时语音合成（CosyVoice）": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-realtime",
+      "音色列表": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-voice-list",
+      "声音复刻（Qwen）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-voice-cloning",
+      "声音设计（Qwen）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-voice-design",
+      "语音合成（Qwen-TTS）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-api"
+    },
+    "语音识别": {
+      "实时语音识别（Paraformer）": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-realtime",
+      "实时语音识别高并发场景": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-realtime-concurrency",
+      "实时语音识别（Fun-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-realtime",
+      "实时语音识别（Qwen-ASR-Realtime）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime",
+      "录音文件识别（Paraformer）": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition",
+      "最佳实践": "https://www.alibabacloud.com/help/zh/model-studio/asr-best-practices",
+      "录音文件识别（Fun-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-file",
+      "录音文件识别（Qwen-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-api-reference",
+      "定制热词": "https://www.alibabacloud.com/help/zh/model-studio/custom-hot-words"
+    },
+    "语音翻译": {
+      "实时音视频翻译（Qwen-Livetranslate-Realtime）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-livetranslate-realtime",
+      "音视频翻译-通义千问": "https://www.alibabacloud.com/help/zh/model-studio/qwen3-livetranslate-flash-api"
+    },
+    "通用文本向量": {
+      "同步接口API详情": "https://www.alibabacloud.com/help/zh/model-studio/text-embedding-synchronous-api"
+    },
+    "多模态向量": {
+      "多模态向量": "https://www.alibabacloud.com/help/zh/model-studio/multimodal-embedding-api-reference"
+    },
+    "更多模型": {
+      "排序模型（Rerank）": "https://www.alibabacloud.com/help/zh/model-studio/text-rerank-api",
+      "意图理解": "https://www.alibabacloud.com/help/zh/model-studio/intent-detect-capability"
+    },
+    "工具包/框架": {
+      "OpenAI兼容-Chat": "https://www.alibabacloud.com/help/zh/model-studio/compatibility-of-openai-with-dashscope",
+      "OpenAI兼容-Responses": "https://www.alibabacloud.com/help/zh/model-studio/compatibility-with-openai-responses-api",
+      "OpenAI兼容-Completions": "https://www.alibabacloud.com/help/zh/model-studio/completions",
+      "OpenAI兼容-Vision": "https://www.alibabacloud.com/help/zh/model-studio/qwen-vl-compatible-with-openai",
+      "OpenAI兼容-File": "https://www.alibabacloud.com/help/zh/model-studio/openai-file-interface",
+      "OpenAI兼容-Batch（文件输入）": "https://www.alibabacloud.com/help/zh/model-studio/openai-compatible-batch-file-input/",
+      "OpenAI兼容-Batch Chat": "https://www.alibabacloud.com/help/zh/model-studio/openai-compatible-batch-chat",
+      "OpenAI兼容-Embedding": "https://www.alibabacloud.com/help/zh/model-studio/embedding-interfaces-compatible-with-openai",
+      "Anthropic API兼容": "https://www.alibabacloud.com/help/zh/model-studio/anthropic-api-messages"
+    },
+    "模型调优（模型训练）": {
+      "视频生成模型微调": "https://www.alibabacloud.com/help/zh/model-studio/wan-video-generation-finetune-api-reference"
+    },
+    "更多": {
+      "错误信息": "https://www.alibabacloud.com/help/zh/model-studio/error-code",
+      "生成临时 API Key": "https://www.alibabacloud.com/help/zh/model-studio/generate-temporary-api-key",
+      "管理异步任务": "https://www.alibabacloud.com/help/zh/model-studio/manage-asynchronous-tasks",
+      "子业务空间的模型调用": "https://www.alibabacloud.com/help/zh/model-studio/model-calling-in-sub-workspace",
+      "上传文件获取临时URL": "https://www.alibabacloud.com/help/zh/model-studio/get-temporary-file-url",
+      "DashScope SDK连接复用配置": "https://www.alibabacloud.com/help/zh/model-studio/connection-multiplexing-configuration"
+    }
+  }
+}

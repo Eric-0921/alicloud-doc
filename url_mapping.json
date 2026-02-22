@@ -1,0 +1,71 @@
+{
+  "=== 实时多模态 ===": "",
+  "实时多模态/客户端事件": "https://www.alibabacloud.com/help/zh/model-studio/client-events",
+  "实时多模态/服务端事件": "https://www.alibabacloud.com/help/zh/model-studio/server-events",
+  "实时多模态/Python SDK": "https://www.alibabacloud.com/help/zh/model-studio/qwen-omni-realtime-python-sdk [NEEDS_VERIFY]",
+  "实时多模态/Java SDK": "https://www.alibabacloud.com/help/zh/model-studio/qwen-omni-realtime-java-sdk [NEEDS_VERIFY]",
+  "实时多模态/实时多模态交互流程": "https://www.alibabacloud.com/help/zh/model-studio/realtime-multimodal-workflow [NEEDS_VERIFY]",
+
+  "=== 语音合成 ===": "",
+  "语音合成/实时语音合成（CosyVoice）": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-realtime-usage [NEEDS_VERIFY]",
+  "语音合成/Java SDK": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-java-sdk [NEEDS_VERIFY]",
+  "语音合成/Python SDK": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-python-sdk [NEEDS_VERIFY]",
+  "语音合成/WebSocket API": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-websocket-api",
+  "语音合成/高并发场景": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-high-concurrency [NEEDS_VERIFY]",
+  "语音合成/声音复刻": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-voice-cloning [NEEDS_VERIFY]",
+  "语音合成/LaTeX 公式转语音": "https://www.alibabacloud.com/help/zh/model-studio/latex-capability-support-description",
+  "语音合成/SSML标记语言介绍": "https://www.alibabacloud.com/help/zh/model-studio/introduction-to-cosyvoice-ssml-markup-language",
+  "语音合成/音色列表": "https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-voice-list [NEEDS_VERIFY]",
+
+  "语音合成/实时语音合成（Qwen-TTS-Realtime）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime",
+  "语音合成/客户端事件 (Qwen-TTS-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime-client-events [NEEDS_VERIFY]",
+  "语音合成/服务端事件 (Qwen-TTS-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime-server-events",
+  "语音合成/Python SDK (Qwen-TTS-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime-python-sdk [NEEDS_VERIFY]",
+  "语音合成/Java SDK (Qwen-TTS-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime-java-sdk [NEEDS_VERIFY]",
+  "语音合成/实时语音合成交互流程": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-realtime-workflow [NEEDS_VERIFY]",
+
+  "语音合成/声音复刻（Qwen）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-voice-cloning",
+  "语音合成/声音设计（Qwen）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts-voice-design [NEEDS_VERIFY]",
+  "语音合成/语音合成（Qwen-TTS）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-tts",
+
+  "=== 语音识别 ===": "",
+  "语音识别/实时语音识别（Paraformer）": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-real-time-usage [NEEDS_VERIFY]",
+  "语音识别/Java SDK (Paraformer Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-real-time-speech-recognition-java-sdk [NEEDS_VERIFY]",
+  "语音识别/Python SDK (Paraformer Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-real-time-speech-recognition-python-sdk",
+  "语音识别/WebSocket API (Paraformer)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-real-time-speech-recognition-api-reference",
+  "语音识别/实时语音识别高并发场景": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-in-high-concurrency-scenarios",
+
+  "语音识别/实时语音识别（Fun-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-realtime-usage [NEEDS_VERIFY]",
+  "语音识别/Python SDK (Fun-ASR Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-realtime-python-sdk [NEEDS_VERIFY]",
+  "语音识别/Java SDK (Fun-ASR Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-realtime-java-sdk",
+  "语音识别/WebSocket API (Fun-ASR)": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-realtime-websocket-api",
+
+  "语音识别/实时语音识别（Qwen-ASR-Realtime）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-real-time-speech-recognition",
+  "语音识别/客户端事件 (Qwen-ASR-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime-client-events [NEEDS_VERIFY]",
+  "语音识别/服务端事件 (Qwen-ASR-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime-server-events",
+  "语音识别/Python SDK (Qwen-ASR-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime-python-sdk [NEEDS_VERIFY]",
+  "语音识别/Java SDK (Qwen-ASR-Realtime)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime-java-sdk",
+  "语音识别/交互流程": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-realtime-workflow [NEEDS_VERIFY]",
+
+  "语音识别/录音文件识别（Paraformer）": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition [NEEDS_VERIFY]",
+  "语音识别/Java SDK (Paraformer File)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition-java-sdk [NEEDS_VERIFY]",
+  "语音识别/Python SDK (Paraformer File)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition-python-sdk [NEEDS_VERIFY]",
+  "语音识别/RESTful API (Paraformer File)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition-api [NEEDS_VERIFY]",
+  "语音识别/最佳实践 (Paraformer File)": "https://www.alibabacloud.com/help/zh/model-studio/paraformer-file-recognition-best-practices [NEEDS_VERIFY]",
+
+  "语音识别/录音文件识别（Fun-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/recording-file-recognition",
+  "语音识别/Python SDK (Fun-ASR File)": "https://www.alibabacloud.com/help/zh/model-studio/funauidio-asr-recorded-speech-recognition-python-sdk",
+  "语音识别/RESTful API (Fun-ASR File)": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-file-recognition-api [NEEDS_VERIFY]",
+  "语音识别/Java SDK (Fun-ASR File)": "https://www.alibabacloud.com/help/zh/model-studio/fun-asr-file-recognition-java-sdk [NEEDS_VERIFY]",
+
+  "语音识别/录音文件识别（Qwen-ASR）": "https://www.alibabacloud.com/help/zh/model-studio/qwen-asr-file-recognition [NEEDS_VERIFY]",
+  "语音识别/定制热词": "https://www.alibabacloud.com/help/zh/model-studio/asr-hotword-customization [NEEDS_VERIFY]",
+
+  "=== 语音翻译 ===": "",
+  "语音翻译/实时音视频翻译（Qwen-Livetranslate-Realtime）": "https://www.alibabacloud.com/help/zh/model-studio/live-translator-api/",
+  "语音翻译/客户端事件 (Qwen-Livetranslate)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-livetranslate-client-events [NEEDS_VERIFY]",
+  "语音翻译/服务端事件 (Qwen-Livetranslate)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-livetranslate-server-events [NEEDS_VERIFY]",
+  "语音翻译/Python SDK (Qwen-Livetranslate)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-livetranslate-python-sdk",
+  "语音翻译/Java SDK (Qwen-Livetranslate)": "https://www.alibabacloud.com/help/zh/model-studio/qwen-livetranslate-java-sdk",
+  "语音翻译/音视频翻译-通义千问": "https://www.alibabacloud.com/help/zh/model-studio/qwen-audio-video-translation [NEEDS_VERIFY]"
+}
